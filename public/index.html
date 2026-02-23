@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Badland Lite - 4 Player</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="layout">
+      <section class="panel">
+        <h1>Badland Lite (4-Player)</h1>
+        <p>Tap <strong>Space</strong>, click, or touch to flap through obstacles.</p>
+
+        <form id="join-form">
+          <label>
+            Name
+            <input id="name" maxlength="18" value="Player" />
+          </label>
+          <label>
+            Room
+            <input id="room" maxlength="24" placeholder="lobby" />
+          </label>
+          <button type="submit">Join Match</button>
+        </form>
+
+        <div id="status">Join a room to begin.</div>
+        <div id="share"></div>
+        <ol id="scoreboard"></ol>
+      </section>
+
+      <canvas id="game" width="1200" height="700"></canvas>
+    </main>
+
+    <script src="/socket.io/socket.io.js"></script>
+    <script src="game.js"></script>
+  </body>
+</html>
