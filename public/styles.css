@@ -1,0 +1,91 @@
+:root {
+  color-scheme: dark;
+  font-family: Inter, system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at 20% 20%, #1d283f, #0c1018 70%);
+  color: #e6edf3;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 320px 1fr;
+  gap: 1rem;
+  min-height: 100vh;
+  padding: 1rem;
+  box-sizing: border-box;
+}
+
+.panel {
+  background: rgba(18, 24, 34, 0.8);
+  border: 1px solid #30363d;
+  border-radius: 14px;
+  padding: 1rem;
+}
+
+#join-form {
+  display: grid;
+  gap: 0.7rem;
+  margin: 1rem 0;
+}
+
+label {
+  display: grid;
+  gap: 0.25rem;
+  font-size: 0.9rem;
+}
+
+input,
+button {
+  font-size: 1rem;
+  border-radius: 10px;
+  border: 1px solid #3f4a5a;
+  padding: 0.55rem 0.65rem;
+  background: #0f1724;
+  color: #e6edf3;
+}
+
+button {
+  background: #1f6feb;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#status {
+  min-height: 1.4rem;
+  color: #79c0ff;
+}
+
+#share {
+  word-break: break-all;
+  color: #7ee787;
+  font-size: 0.92rem;
+  margin-top: 0.45rem;
+}
+
+#scoreboard {
+  margin-top: 1rem;
+  padding-left: 1.2rem;
+}
+
+canvas {
+  width: 100%;
+  height: calc(100vh - 2rem);
+  background: linear-gradient(#182746, #0d1631 35%, #090f1f);
+  border-radius: 14px;
+  border: 1px solid #2f3b53;
+}
+
+@media (max-width: 1060px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  canvas {
+    height: auto;
+    aspect-ratio: 12 / 7;
+  }
+}

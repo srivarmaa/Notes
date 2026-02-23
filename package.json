@@ -1,0 +1,13 @@
+{
+  "name": "notes-multiplayer-badland-lite",
+  "version": "1.0.0",
+  "description": "4-player realtime 2D obstacle game playable on localhost or shared links",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.19.2",
+    "socket.io": "^4.8.1"
+  }
+}
